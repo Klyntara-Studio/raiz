@@ -1,5 +1,5 @@
-**Raíz** es un explorador de archivos con acceso root para LG webOS, al estilo de ZArchiver en Android.
+**Raíz** is a root-access file explorer for LG webOS, in the spirit of ZArchiver on Android.
 
-Permite navegar el sistema de archivos de la TV, abrir y editar archivos de texto, copiar, mover, eliminar y renombrar con selección múltiple, cambiar permisos y propietario, comprimir y extraer (zip, tar, tar.gz/bz2/xz), y buscar con comodines. Se maneja con el control remoto (D-pad + colores), con Magic Remote/mouse o con teclado USB/Bluetooth.
+Lets you browse the TV's filesystem, open and edit text files, copy, move, delete, and rename with multi-select, change permissions and ownership, compress and extract (zip, tar, tar.gz/bz2/xz), and search with wildcards. Works with the remote (D-pad + color buttons), with a Magic Remote/mouse, or with a USB/Bluetooth keyboard. You can also install other `.ipk`/`.deb` packages right from the explorer, with a choice of install modes for TVs that behave differently.
 
-**Requiere una TV rooteada** (cualquier exploit que dé una shell root) y Homebrew Channel instalado. Es un proyecto experimental de un solo desarrollador: modifica archivos del sistema con permisos de root, así que se usa bajo el propio riesgo de quien lo instala.
+**Requires a rooted TV** (any exploit that gives you a root shell) and Homebrew Channel installed. This is a one-developer, experimental project: it modifies system files with root permissions, so use it at your own risk.
